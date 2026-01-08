@@ -1,5 +1,4 @@
 # Hi, I’m Stephen 👋
-![Static Badge](https://img.shields.io/badge/OPEN%20TO%20WORK-f59e0b)
 
 I'm a 🇺🇸 Chicago-based 👨‍💻 **frontend developer** focused on building intuitive and visually engaging user interfaces. With a strong background in 🎨 **UI/UX design**, I bridge design and development to create experiences that are both polished and performant. Currently 👀 seeking new opportunities to bring thoughtful code and design together on impactful projects.
 
